@@ -1,0 +1,109 @@
+.modal-overlay {
+    z-index: 1000;
+    background: rgb(0 0 0 / 60%);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: fixed;
+    inset: 0px;
+}
+
+.modal-box {
+  width: 900px;
+  max-height: 80vh;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 20px 24px;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+  padding: 18px 24px;
+}
+
+.modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+  color: #1f2937;
+}
+
+.modal-content {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.modal-content p {
+  margin-bottom: 16px;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.modal-btn {
+  background: #1f3a4d;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-btn:hover {
+  background: #162c3a;
+}
+
+.paragraph-btn {
+  background: #1f3a4d;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.paragraph-btn:hover {
+  background: #162c3a;
+}
+
+.blur-bg * {
+  filter: blur(3px);
+  pointer-events: none;
+}
+
+.blur-bg .logo-img {
+  filter: none;
+}
+
+.blur-bg, .blur-bg * {
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+.blur-bg .logo-img {
+  filter: blur(0);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+
+/* 🔥 BLUR ONLY BACKGROUND */
+.blur-bg {
+  filter: blur(4px);
+  pointer-events: none;
+}

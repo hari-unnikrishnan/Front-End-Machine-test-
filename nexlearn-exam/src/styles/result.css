@@ -1,0 +1,124 @@
+/* PAGE */
+.result-container {
+  min-height: 100vh;
+  background: #dbe3e8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HEADER */
+.result-header {
+  width: 100%;
+  background: #fff;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+}
+
+.logo h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.logo p {
+  font-size: 12px;
+  color: gray;
+}
+
+.logout-btn {
+  background: #1f3a4d;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* CARD */
+.result-card {
+  margin-top: 60px;
+  background: transparent;
+  width: 420px;
+  text-align: center;
+}
+
+/* SCORE BOX */
+.score-box {
+  background: linear-gradient(135deg, #1f3a4d, #256d85);
+  color: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+}
+
+.score-box p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.score-box h2 {
+  font-size: 42px;
+  margin-top: 10px;
+}
+
+/* DETAILS */
+.result-details {
+  text-align: left;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 15px;
+  color: #1f2937;
+}
+
+/* ICON */
+.icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  color: white;
+}
+
+.icon.total { background: #f59e0b; }
+.icon.correct { background: #22c55e; }
+.icon.wrong { background: #ef4444; }
+.icon.skip { background: #6b7280; }
+
+.row span {
+  flex: 1;
+}
+
+/* BUTTON */
+.done-btn {
+  margin-top: 20px;
+  width: 100%;
+  background: #1f3a4d;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.done-btn:hover {
+  background: #162c3a;
+}

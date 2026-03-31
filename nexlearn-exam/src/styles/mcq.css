@@ -1,0 +1,196 @@
+.q-container {
+  background: #b4b4b4;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* HEADER */
+.q-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timer {
+  background: #1f3a4d;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* MAIN */
+.q-main {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* LEFT */
+.q-left {
+  flex: 2;
+}
+
+.read-btn {
+  background: #2c6b87;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* CARD */
+.question-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.question-img {
+  width: 200px;
+  margin-top: 10px;
+}
+
+/* OPTIONS */
+.options {
+  margin-top: 15px;
+}
+
+.option {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: #fff;
+  cursor: pointer;
+  color: #000;
+}
+
+.option.active {
+  border-color: #1f3a4d;
+}
+
+/* BUTTONS */
+.q-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.mark {
+  background: purple;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.prev {
+  background: #727272;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.next {
+  background: #1f3a4d;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* RIGHT */
+.q-right {
+  flex: 1;
+}
+
+.q-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 8px;
+}
+
+.box {
+  padding: 10px;
+  background: #fff;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.green {
+  background: #4caf50;
+  color: white;
+}
+
+.red {
+  background: #e53935;
+  color: white;
+}
+
+/* LEGEND */
+.legend {
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.green-box::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #4caf50;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.red-box::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #e53935;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.purple-box::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: purple;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.title {
+  color: #000;
+}
+
+.question-text{
+    color: #000;
+}
+.q-top{
+    color: #000;
+}
+.box{
+    color: #000;
+}
+.optioms{
+    color: #000;
+}
+.green-box{
+    color: #000;
+     margin-right: 10px;
+}
+
+.red-box{
+    color: #000;
+    margin-right: 10px;
+}
+.purple-box{
+    color: #000;
+}

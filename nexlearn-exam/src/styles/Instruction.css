@@ -1,0 +1,137 @@
+/* PAGE */
+.exam-container {
+  min-height: 100vh;
+  background: #c2c2c2;
+  padding: 20px 40px;
+  font-family: sans-serif;
+}
+
+/* HEADER */
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 18px;
+  color: #1f3a4d;
+}
+
+.logo span {
+  display: block;
+  font-size: 10px;
+  color: #6b7280;
+}
+
+.logout-btn {
+  background: #1f3a4d;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+}
+
+/* TITLE */
+.exam-title {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 22px;
+  color: #1f2937;
+}
+
+/* CARD */
+.exam-card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #1f3a4d;
+  color: white;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.exam-stat p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.exam-stat h3 {
+  font-size: 26px;
+  margin-top: 5px;
+}
+
+/* DIVIDER */
+.divider {
+  width: 1px;
+  height: 50px;
+  background: rgba(255,255,255,0.3);
+}
+
+/* INSTRUCTIONS */
+.instructions {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #374151;
+}
+
+.instructions h4 {
+  margin-bottom: 10px;
+}
+
+.instructions ol {
+  padding-left: 18px;
+}
+
+.instructions li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.start-btn {
+  display: block;
+  margin: 30px auto;
+  background: #1f3a4d;
+  color: white;
+  padding: 12px 40px;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: 0.3s;
+  width: 30%;
+}
+
+.start-btn:hover {
+  background: #162c3a;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 617px;
+}
+
+/* ICON */
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* TEXT */
+.logo-text h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f3a4d;
+  margin: 0;
+}
+
+.logo-text p {
+  font-size: 10px;
+  color: #6b7280;
+  margin: 0;
+}

@@ -1,0 +1,114 @@
+/* --- Background Blur Logic --- */
+.q-container {
+  transition: filter 0.3s ease; /* Smooth transition when blurring */
+}
+
+.blur-bg {
+  filter: blur(8px); /* The "Glass" effect */
+  pointer-events: none; /* Prevents clicking things while blurred */
+  user-select: none;
+}
+
+/* --- Modal Overlay (Darkens the background) --- */
+.submit-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent black */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* --- Modal Box Styling --- */
+.submit-box {
+  background: white;
+  width: 450px;
+  border-radius: 12px;
+  padding: 24px;
+  color: #333;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.submit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.submit-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.close-x {
+  cursor: pointer;
+  font-size: 20px;
+  color: #666;
+}
+
+.modal-divider {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 15px 0;
+}
+
+/* --- Icon Squares & Rows --- */
+.submit-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.icon-square {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-right: 15px;
+}
+
+/* Colors matching your image */
+.dark-blue { background-color: #3b4b61; }
+.orange    { background-color: #f39c12; }
+.green     { background-color: #27ae60; }
+.purple    { background-color: #8e44ad; }
+
+.row-label {
+  flex-grow: 1; /* Pushes the value to the right */
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.row-value {
+  font-weight: 700;
+  color: #000;
+  font-size: 1.1rem;
+}
+
+/* --- Final Submit Button --- */
+.final-submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #1e293b; /* Dark Navy */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.final-submit-btn:hover {
+  background-color: #0f172a;
+}

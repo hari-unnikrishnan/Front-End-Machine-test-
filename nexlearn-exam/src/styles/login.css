@@ -1,0 +1,155 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #020617;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background */
+.login-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, #0b1f3a, #020617);
+}
+
+/* Card */
+.login-card {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Left Panel */
+.login-left {
+  width: 50%;
+  background: linear-gradient(to bottom right, #1f3a4d, #0f172a);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.login-logo h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.login-logo p {
+  font-size: 12px;
+  color: #cbd5f5;
+  margin-top: 4px;
+}
+
+/* Right Panel */
+.login-right {
+  width: 50%;
+  background: #f8fafc;
+  padding: 32px;
+}
+
+/* Text */
+.login-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.login-subtext {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* Input */
+.login-input-group {
+  margin-bottom: 20px;
+}
+
+.login-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.login-input-box {
+  display: flex;
+  align-items: center;
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 12px;
+  background: white;
+  color: #020617;
+}
+
+.login-input-box span {
+  margin-right: 8px;
+  color: #020617;
+}
+
+.login-input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  color: #020617;
+}
+
+/* Terms */
+.login-terms {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.login-terms span {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Button */
+.login-button {
+  width: 100%;
+  background: #1f3a4d;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #162c3a;
+}
+
+.otp-input{
+    color: #020617;
+} 
+/* Responsive */
+@media (max-width: 768px) {
+  .login-card {
+    flex-direction: column;
+  }
+
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    width: 100%;
+  }
+}
